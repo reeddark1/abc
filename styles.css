@@ -1,0 +1,14 @@
+:root {
+  --bg:#0d0c0b; --surface:#171512; --surface-2:#211d18;
+  --text:#f6f0e3; --muted:#aaa293; --gold:#c89a50; --line:#302c25;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+.topbar{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.brand{color:var(--gold);font-size:25px;font-weight:800;text-decoration:none}.topbar nav{display:flex;gap:22px}.topbar nav a{color:var(--muted);text-decoration:none}.topbar nav a:hover{color:var(--text)}
+.hero{min-height:390px;display:grid;place-items:center;text-align:center;padding:70px 20px;background:radial-gradient(circle at 50% 30%,#30261a 0,#17130f 38%,var(--bg) 75%)}
+.eyebrow{color:var(--gold);letter-spacing:2px}.hero h1{font-size:clamp(42px,8vw,78px);margin:14px 0}.lead{color:var(--muted);font-size:19px}
+main{max-width:1120px;margin:auto;padding:48px 20px 90px}.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.section-heading span{color:var(--muted)}
+.books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px}.book-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:.25s}.book-card:hover{transform:translateY(-5px);border-color:#64543b}.cover{aspect-ratio:4/5;display:grid;place-items:center;font-size:52px;background:linear-gradient(145deg,#493923,#191714)}.book-info{padding:18px}.book-info h3{margin:0 0 8px}.book-info p{margin:0;color:var(--muted);line-height:1.8}.empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed #484238;border-radius:16px;padding:42px}
+footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);padding:28px}
+@media(max-width:600px){.topbar{height:auto;min-height:68px;padding:12px 5%}.brand{font-size:20px}.topbar nav{gap:12px}.admin-link{display:none}.hero{min-height:320px}}

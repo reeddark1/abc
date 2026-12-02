@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة الإدارة - روايات أسامة</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html">روايات أسامة</a><nav><a href="index.html">المكتبة</a></nav></header>
+  <main class="admin-main">
+    <section id="login-panel" class="panel">
+      <h1>تسجيل دخول الإدارة</h1>
+      <p class="muted">هذه نسخة واجهة فقط؛ يجب ربط مصادقة آمنة قبل النشر العام.</p>
+      <form id="login-form"><input id="email" type="email" value="erthtou@gmail.com" required><input id="password" type="password" placeholder="كلمة المرور" required minlength="8"><button type="submit">دخول</button></form>
+    </section>
+    <section id="admin-panel" class="panel hidden">
+      <h1>إدارة الروايات</h1>
+      <form id="book-form"><input id="title" placeholder="عنوان الرواية" required><textarea id="description" placeholder="نبذة الرواية"></textarea><label><input id="published" type="checkbox" checked> منشورة</label><button type="submit">إضافة الرواية</button></form>
+      <div id="admin-books"></div>
+    </section>
+  </main>
+  <style>.admin-main{max-width:760px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px}.muted{color:var(--muted)}form{display:grid;gap:12px}input,textarea{width:100%;border:1px solid var(--line);background:#100f0d;color:var(--text);border-radius:10px;padding:13px;font:inherit}textarea{min-height:110px}button{border:0;background:var(--gold);color:#17130f;border-radius:10px;padding:13px;font-weight:bold;cursor:pointer}.hidden{display:none}.admin-item{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:20px;padding-top:20px}.delete{background:#8d3f36;color:white}</style>
+  <script src="admin.js"></script>
+</body></html>

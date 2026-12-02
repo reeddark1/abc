@@ -1,49 +1,38 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>روايات أسامة</title>
-  <meta name="description" content="اقرأ روايات أسامة" />
-  <style>
-    :root { --bg:#0d0c0b; --card:#171512; --text:#f5efe4; --muted:#afa797; --accent:#c99e57; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:Tahoma, Arial, sans-serif; background:var(--bg); color:var(--text); }
-    header { height:76px; display:flex; align-items:center; justify-content:space-between; padding:0 6%; border-bottom:1px solid #2a2722; }
-    .brand { color:var(--accent); font-size:24px; font-weight:bold; text-decoration:none; }
-    nav a { color:var(--muted); text-decoration:none; margin-right:24px; }
-    .hero { min-height:360px; display:grid; place-items:center; text-align:center; padding:60px 20px; background:linear-gradient(135deg,#17130f,#0d0c0b); }
-    .hero h1 { font-size:clamp(38px,7vw,72px); margin:0 0 16px; }
-    .hero p { color:var(--muted); font-size:18px; }
-    main { max-width:1100px; margin:auto; padding:48px 20px 80px; }
-    h2 { margin-bottom:24px; }
-    .books { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:22px; }
-    .book { background:var(--card); border:1px solid #2b2823; border-radius:16px; overflow:hidden; }
-    .cover { aspect-ratio:4/5; display:grid; place-items:center; background:linear-gradient(145deg,#3a3022,#191715); font-size:55px; }
-    .book-info { padding:18px; }
-    .book-info h3 { margin:0 0 8px; }
-    .book-info p { color:var(--muted); line-height:1.8; }
-    .empty { color:var(--muted); border:1px dashed #474136; border-radius:16px; padding:32px; text-align:center; }
-  </style>
+  <meta name="description" content="مكتبة روايات أسامة">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="#">روايات أسامة</a>
-    <nav><a href="#books">الروايات</a></nav>
+  <header class="topbar">
+    <a class="brand" href="index.html">روايات أسامة</a>
+    <nav>
+      <a href="#library">المكتبة</a>
+      <a href="admin.html" class="admin-link">لوحة الإدارة</a>
+    </nav>
   </header>
 
   <section class="hero">
     <div>
+      <p class="eyebrow">مكتبة الروايات</p>
       <h1>عالم من الحكايات</h1>
-      <p>قصص تُحكى، وعوالم تستحق الاكتشاف.</p>
+      <p class="lead">قصص تُحكى، وعوالم تستحق الاكتشاف.</p>
     </div>
   </section>
 
-  <main id="books">
-    <h2>الروايات</h2>
-    <div class="books" id="books-list">
-      <div class="empty">لا توجد روايات منشورة حاليًا.<br />ستظهر الروايات هنا فور نشرها.</div>
+  <main id="library">
+    <div class="section-heading">
+      <h2>الروايات المنشورة</h2>
+      <span id="book-count"></span>
     </div>
+    <div id="books-list" class="books-grid"></div>
   </main>
+
+  <footer>© <span id="year"></span> روايات أسامة</footer>
 </body>
 </html>
